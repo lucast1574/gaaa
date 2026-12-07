@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b2e">
+  <meta name="description" content="Un rincón del universo para la beba sideral.">
+  <title>La beba sideral ✦</title>
+  <style>
+    :root { color-scheme: dark; --cream: #fff3dc; --pink: #ffb8d2; --lavender: #c9b7ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; overflow-x: hidden; color: var(--cream); font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif; background: radial-gradient(ellipse at 50% 38%, #39236d 0, #1c1647 38%, #100b2e 75%); }
+    body::before, body::after { content: ""; position: fixed; inset: 0; pointer-events: none; }
+    body::before { opacity: .5; background-image: radial-gradient(1px 1px at 8% 19%,white 99%,transparent),radial-gradient(2px 2px at 22% 72%,#ffe5a8 99%,transparent),radial-gradient(1px 1px at 39% 14%,white 99%,transparent),radial-gradient(2px 2px at 78% 25%,#ffd6ea 99%,transparent),radial-gradient(1px 1px at 91% 68%,white 99%,transparent),radial-gradient(1px 1px at 62% 83%,white 99%,transparent),radial-gradient(2px 2px at 13% 88%,#c8b7ff 99%,transparent),radial-gradient(1px 1px at 70% 53%,white 99%,transparent); background-size: 330px 300px; }
+    body::after { background: radial-gradient(ellipse at center,transparent 30%,#0d0923aa 100%); }
+    main { position: relative; z-index: 1; min-height: 100vh; display: grid; place-items: center; padding: 3rem 1.25rem; text-align: center; }
+    .card { width: min(100%, 700px); }
+    .eyebrow { color: var(--lavender); text-transform: uppercase; letter-spacing: .22em; font-size: .75rem; font-weight: 800; }
+    h1 { margin: .45rem 0 1rem; font-size: clamp(2.7rem, 9vw, 5.8rem); line-height: .98; letter-spacing: -.055em; text-shadow: 0 0 35px #ffaad855; }
+    h1 span { color: var(--pink); }
+    .orbit { position: relative; width: 205px; height: 205px; margin: 2rem auto 1.5rem; border: 1px solid #ffffff30; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 0 60px #a985ff26, inset 0 0 45px #a985ff16; }
+    .moon { width: 108px; height: 108px; border-radius: 50%; background: linear-gradient(145deg,#fff3ce,#ffc2d7 63%,#c8a9ff); box-shadow: 0 0 45px #ffcee9aa; position: relative; }
+    .moon::before,.moon::after { content:""; position:absolute; border-radius:50%; background:#eaaeca55; width:20px;height:14px;left:23px;top:29px; transform:rotate(-25deg); }
+    .moon::after { width:12px;height:9px;left:65px;top:64px; }
+    .satellite { position:absolute; top:22px; right:27px; font-size:1.55rem; animation: float 3s ease-in-out infinite; }
+    .spark { position:absolute; color:#ffe7a8; font-size:1.2rem; }
+    .s1 { left:19px; top:68px; } .s2 { right:22px; bottom:35px; color:var(--pink); }
+    p { color:#e5dcf7; font-size:clamp(1rem,2.7vw,1.2rem); line-height:1.7; max-width:510px; margin:0 auto; }
+    .note { display:inline-block; margin-top:1.7rem; padding:.75rem 1.15rem; border:1px solid #ffffff25; border-radius:999px; background:#ffffff0c; color:#ffe8b8; font-size:.92rem; }
+    .footer { margin-top:3rem; color:#aaa0c9; font-size:.78rem; letter-spacing:.08em; }
+    @keyframes float { 50% { transform:translateY(-8px) rotate(9deg); } }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation:none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="title">
+      <div class="eyebrow">un universo pequeñito, todo tuyo</div>
+      <h1 id="title">La beba <span>sideral</span></h1>
+      <div class="orbit" aria-hidden="true"><div class="moon"></div><span class="satellite">🚀</span><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+      <p>Hola, pequeña astronauta. Desde que llegaste, el universo tiene una estrella favorita: <strong>tú</strong>.</p>
+      <div class="note">✦ hecha de polvo de estrellas y mucho amor ✦</div>
+      <div class="footer">MISIÓN: BRILLAR A TU MANERA · GALAXIA GAAAA</div>
+    </section>
+  </main>
+</body>
+</html>
